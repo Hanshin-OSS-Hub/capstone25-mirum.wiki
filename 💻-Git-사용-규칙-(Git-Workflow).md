@@ -1,7 +1,8 @@
 # 1. 브랜치 전략 (Branching Strategy)
 
 ```
-mirum-project/  <- Git 레포지토리의 최상위(root) 폴더
+main/  <- Git 레포지토리의 최상위(root) 폴더
+│
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── feature-request.md
@@ -30,10 +31,10 @@ mirum-project/  <- Git 레포지토리의 최상위(root) 폴더
 안정된 버전만을 관리하는 브랜치. develop 브랜치에서 테스트 후 병합(Merge)<br>
 ### - develop<br>
 모든 기능 개발은 이 브랜치에서.<br>
-### - feature/[기능이름]<br>
+### - feature/[기능이름 - 이슈번호]<br>
 새로운 기능을 개발할 때 사용하는 브랜치. develop 브랜치에서 생성, 개발이 완료되면 develop 브랜치로 Pull Request.<br>
 예시: feature/login-ui, feature/task-card-api<br>
-### - fix/[수정내용]<br>
+### - fix/[수정내용 - 이슈번호]<br>
 버그 수정할 때 사용하는 브랜치.<br>
 ## ⚠️ 중요<br>
 main과 develop 브랜치에는 절대로 **직접 커밋(Commit)하지 않습니다.**<br>
