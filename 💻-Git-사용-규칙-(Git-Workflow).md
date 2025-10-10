@@ -1,5 +1,31 @@
 # 1. 브랜치 전략 (Branching Strategy)
 
+```
+mirum-project/  <- Git 레포지토리의 최상위(root) 폴더
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── feature-request.md
+│   │   └── bug-report.md
+│   └── PULL_REQUEST_TEMPLATE.md
+│
+├── backend/  <- 백엔드 프로젝트 폴더
+│   ├── src/
+│   ├── build.gradle  (또는 pom.xml 등)
+│   └── README.md     (백엔드 개발 환경 세팅 방법)
+│
+├── frontend/  <- 프론트엔드 프로젝트 폴더
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── README.md     (프론트엔드 개발 환경 세팅 방법)
+│
+├── docs/      <- 기획, 디자인, 회의록 등 문서 폴더 (선택 사항)
+│   └── weekly-meeting-2025-10-10.md
+│
+├── .gitignore <- 공통 .gitignore 파일
+└── README.md  <- 프로젝트 전체 소개 파일
+```
+
 ### - main<br>
 안정된 버전만을 관리하는 브랜치. develop 브랜치에서 테스트 후 병합(Merge)<br>
 ### - develop<br>
