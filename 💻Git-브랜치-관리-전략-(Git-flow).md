@@ -28,9 +28,7 @@ mirum-project/                          <- 📂 최상위 레포지토리 폴더
 ├── .gitignore                          <- 🚫 버전 관리 제외 목록
 └── README.md                           <- 📖 프로젝트 전체 소개
 ```
-## ⚠️ 중요<br>
-main과 develop 브랜치에는 절대로 **직접 커밋(Commit)하지 않습니다.**
----
+
 <br>
 
 `main`: 🌳 출시 가능한 최종 버전
@@ -67,27 +65,6 @@ develop 브랜치에서 발생한 버그를 수정할 때 사용합니다. devel
 
 <br>
 
-
-
-
-
-# 2. 커밋 메시지 규칙 (Commit Message Convention)
-
-**타입: 제목**
-
-타입 종류
-
-feat - 새로운 기능 추가<br>
-fix - 버그 수정<br>
-docs - 문서 수정 (README.md 등)<br>
-refactor - 코드 리팩토링 (기능 변경 없이 코드 구조 개선)<br>
-test - 테스트 코드 추가 또는 수정<br>
-chore - 기타 등등 (코드 포맷팅, 세미콜론 etc.)<br>
-
-예시<br>
-feat: 로그인 페이지 UI 구현<br>
-fix: 칸반보드 카드 이동 시 발생하는 렌더링 오류 수정<br>
-docs: 팀 그라운드 룰에 Git 규칙 추가<br>
 
 
 # 3. Pull Request (PR) 규칙
