@@ -1,7 +1,7 @@
 # 💻 MIRUM 프로젝트 WIKI
 
 ### 🧭 프로젝트 가이드라인 (Guideline)
-* [커밋 메시지 규칙 (Commit Message Convention)] (✍️ 커밋 메시지 규칙 (Commit Message Convention))
+* [커밋 메시지 규칙 (Commit Message Convention)] (커밋 메시지 규칙 (Commit Message Convention))
 * [Git 브랜치 관리 전략 (Git flow)] (💻 Git 브랜치 관리 전략 (Git flow))
 * [작업 진행 절차 (Workflow)] (💻 작업 진행 절차 (Workflow))
 * [트러블 슈팅 템플릿] (📄 트러블 슈팅 템플릿)
