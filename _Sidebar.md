@@ -4,6 +4,7 @@
 * [[📝 커밋 메시지 규칙 (Commit Message Convention)|커밋 메시지 규칙 (Commit Message Convention)]]
 * [[🌳 Git 브랜치 관리 전략 (Git flow)|Git 브랜치 관리 전략 (Git flow)]]
 * [[⚙️ 작업 진행 절차 (Workflow)|작업 진행 절차 (Workflow)]]
+* [[📂 디렉토리 구조|📂 디렉토리 구조]]
 
 
 
