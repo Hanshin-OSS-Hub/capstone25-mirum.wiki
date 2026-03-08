@@ -27,12 +27,14 @@
 - **원인:** 각 핸들러 파일에서 `let users = database.users` 형태로 **값 복사/별도 참조**를 사용하여 데이터가 공유되지 않음.
 - **해결:** 모든 핸들러에서 `database.users`와 같이 **직접 참조**하는 방식으로 변경하여 싱글톤 인스턴스를 공유하도록 수정.
 
+<del>
 ### 3.2 DELETE 요청 시 400 Bad Request
 - **증상:** 멤버 추방/탈퇴 시 400 에러 발생.
 - **원인:** 일부 환경에서 `DELETE` 메서드에 Body를 포함할 경우 처리가 불안정함.
 - **해결:**
     - 방법 1: `POST .../delete` 형태로 메서드 변경.
     - 방법 2: Query Parameter (`?targetName=...`) 사용.
+</del>
 
 ### 3.3 필드명 불일치
 - **증상:** 초대 목록이 화면에 렌더링되지 않음.
@@ -43,7 +45,7 @@
 
 이 가이드는 `src/mocks/api/` 폴더 내의 핸들러 코드를 처음 읽는 개발자가 로직을 빠르게 파악할 수 있도록 돕는 요약본입니다.
 
-### 1. 공통 패턴 (Common Patterns)
+### 4.1 공통 패턴 (Common Patterns)
 
 *   **응답 표준화 (Standardized Response):**
     *   모든 핸들러는 `common.js`의 `successResponse(data, status)`와 `errorResponse(message, status)`를 사용합니다.
@@ -57,7 +59,7 @@
     *   각 핸들러 도입부에서 `Authorization` 헤더 유무를 체크합니다.
     *   `parseUsername(token)` 유틸리티를 사용하여 토큰에서 유저 ID를 추출하고, 이를 통해 인증 및 인가(Authorization)를 수행합니다.
 
-### 2. 파일별 핵심 로직 요약 (Key Logic by File)
+### 4.2 파일별 핵심 로직 요약 (Key Logic by File)
 
 #### 🔐 `auth.js` (인증 & 유저 관리)
 *   **ID 생성 전략:** `Math.max(...ids) + 1` 방식을 사용하여, 유저 삭제 후 다시 생성할 때도 ID가 중복되지 않도록 안전하게 처리합니다.
