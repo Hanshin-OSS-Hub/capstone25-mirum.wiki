@@ -60,6 +60,15 @@
 </details>
 
 <details>
+<summary>📝 동계방학 (12/15 ~ 3/3) </summary>
+<div markdown="1">
+
+- [[👨🏻‍💻 개인 회고록 박규민|1월 1주차]]
+
+</div>
+</details>
+
+<details>
 <summary>📝 개발 4주차(3/13 ~ 3/19) </summary>
 <div markdown="1">
 
