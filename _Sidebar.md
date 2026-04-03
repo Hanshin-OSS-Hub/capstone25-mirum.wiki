@@ -97,7 +97,7 @@
 </details>
 
 <details>
-<summary>📝 개발 5주차(3/20 ~ 3/27) </summary>
+<summary>📝 개발 6주차(3/28 ~ 4/3) </summary>
 <div markdown="1">
 
 - [[👨🏻‍💻 WEEK 6 개인 회고록 박규민|3월 5주차 주간보고서 박규민]]
