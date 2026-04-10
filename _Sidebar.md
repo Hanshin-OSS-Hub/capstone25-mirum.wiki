@@ -112,7 +112,7 @@
 </details>
 
 <details>
-<summary>📝 개발 6주차(3/28 ~ 4/3) </summary>
+<summary>📝 개발 7주차(4/6 ~ 4/10) </summary>
 <div markdown="1">
 
 - [[👨🏻‍💻 WEEK 7 개인 회고록 박규민|4월 2주차 주간보고서 박규민]]
